@@ -1,5 +1,3 @@
-# MaxiBlocks resources for WordPress
-
 MaxiBlocks offers a comprehensive set of resources to help you build, customise, and enhance your WordPress website. Below is a curated list of articles and guides to get you started and help you make the most of your WordPress experience.
 
 ## Getting started with WordPress
